@@ -220,6 +220,9 @@ function Index() {
               </div>
             ))}
           </div>
+          <div className="mt-10 text-center">
+            <a href="https://www.booking.com/Share-XuddQVE" target="_blank" rel="noopener noreferrer" className="inline-block rounded-full bg-primary px-8 py-3 text-sm font-medium uppercase tracking-widest text-primary-foreground hover:opacity-90">Rezervovat na Booking.com</a>
+          </div>
         </div>
       </section>
 
